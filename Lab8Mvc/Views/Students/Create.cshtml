@@ -1,0 +1,6 @@
+@model StudentForm
+<h1>Create Student</h1><form asp-action="Create" method="post"><input type="hidden" asp-for="Item.StudentID"/><div asp-validation-summary="All"></div>
+<label asp-for="Item.FirstName"></label><input asp-for="Item.FirstName" type="text" /><span asp-validation-for="Item.FirstName"></span>
+<label asp-for="Item.LastName"></label><input asp-for="Item.LastName" type="text" /><span asp-validation-for="Item.LastName"></span>
+<label asp-for="Item.EnrollmentDate"></label><input asp-for="Item.EnrollmentDate" type="date" /><span asp-validation-for="Item.EnrollmentDate"></span>
+<button type="submit">Save</button></form><a asp-action="Index">Back</a>

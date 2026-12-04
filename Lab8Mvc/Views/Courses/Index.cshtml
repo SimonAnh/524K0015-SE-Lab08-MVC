@@ -1,0 +1,3 @@
+@model List<Course>
+@{ViewData["Title"]="Courses";}
+<h1>Courses</h1><a class="button" asp-action="Create">Create</a><table><thead><tr><th>CourseID</th><th>Title</th><th>Credits</th><th>DepartmentID</th><th>Actions</th></tr></thead><tbody>@foreach(var item in Model){<tr><td>@item.CourseID</td><td>@item.Title</td><td>@item.Credits</td><td>@item.DepartmentID</td><td><a asp-action="Details" asp-route-id="@item.CourseID">Details</a> <a asp-action="Edit" asp-route-id="@item.CourseID">Edit</a> <a asp-action="Delete" asp-route-id="@item.CourseID">Delete</a></td></tr>}</tbody></table>

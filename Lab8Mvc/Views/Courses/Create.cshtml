@@ -1,0 +1,6 @@
+@model CourseForm
+<h1>Create Course</h1><form asp-action="Create" method="post"><input type="hidden" asp-for="Item.CourseID"/><div asp-validation-summary="All"></div>
+<label asp-for="Item.Title"></label><input asp-for="Item.Title" type="text" /><span asp-validation-for="Item.Title"></span>
+<label asp-for="Item.Credits"></label><input asp-for="Item.Credits" type="number" /><span asp-validation-for="Item.Credits"></span>
+<label asp-for="Item.DepartmentID"></label><select asp-for="Item.DepartmentID" asp-items="Model.DepartmentIDOptions"><option value="">Choose...</option></select><span asp-validation-for="Item.DepartmentID"></span>
+<button type="submit">Save</button></form><a asp-action="Index">Back</a>

@@ -1,0 +1,2 @@
+@model Department
+<h1>Delete Department</h1><div asp-validation-summary="All"></div><p>Delete record @Model.DepartmentID?</p><form asp-action="Delete" method="post"><input type="hidden" name="id" value="@Model.DepartmentID"/><button type="submit">Confirm delete</button></form><a asp-action="Index">Cancel</a>
